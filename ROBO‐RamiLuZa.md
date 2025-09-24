@@ -16,3 +16,5 @@ Diagrama eletrico no Tinkercard (todos)
 -Mecatronica
 
 -Teste e ajustes
+
+<img width="852" height="408" alt="image" src="https://github.com/user-attachments/assets/cee6c95c-b390-4010-abb8-1212d2b9dbed" />
